@@ -1,3 +1,7 @@
+Juan Felipe Gaviria Giraldo
+
+Michael Stiven Zuleta Hernandez
+
 # RutaSegura · Código base del taller de pruebas (ASCAS12)
 
 RutaSegura es una plataforma de venta de tiquetes de bus intermunicipal. Este repositorio es el **sistema bajo prueba** común para todos los grupos del taller. Ustedes **no tienen que construir la aplicación**: deben probarla según el enunciado que les correspondió.

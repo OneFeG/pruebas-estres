@@ -1,0 +1,3 @@
+NanoCpus=1000000000 Memory=536870912 Pool=50
+Docker 29.9.3; VM 8 CPU; 4045660160 bytes
+k6.exe v2.3.0 (commit/e088784614, go1.26.8, windows/amd64)

@@ -1,0 +1,11 @@
+services:
+  api:
+    environment:
+      DB_POOL_MAX: 50
+      DATABASE_URL: postgres://ruta:ruta@db:5432/rutasegura?application_name=api_ensayo
+    ports: !override
+      - "127.0.0.1:13080:3000"
+  db:
+    ports: !reset []
+  pasarela:
+    ports: !reset []

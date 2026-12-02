@@ -1,0 +1,18 @@
+Pager usage is off.
+BEGIN
+Ventas multiples: dos o mas derechos de viaje no cancelados
+ viaje_id | asiento | ventas | ids 
+----------+---------+--------+-----
+(0 rows)
+
+Bloqueos huerfanos: ninguna reserva que justifique el bloqueo
+ viaje_id | numero | bloqueado_hasta | sin_historial 
+----------+--------+-----------------+---------------
+(0 rows)
+
+Reservas vigentes duplicadas: no contar rechazos ni cancelaciones historicas
+ viaje_id | asiento | reservas | ids 
+----------+---------+----------+-----
+(0 rows)
+
+COMMIT
